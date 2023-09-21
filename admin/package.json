@@ -5,15 +5,15 @@
   "author": "UK",
   "license": "MIT",
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "install:clean": "rm -rf node_modules/ && rm -rf package-lock.json && npm install && npm start",
     "compile:scss": "sass src/assets/scss/argon-dashboard-react.scss src/assets/css/argon-dashboard-react.css",
     "minify:scss": "sass src/assets/scss/argon-dashboard-react.scss src/assets/css/argon-dashboard-react.min.css --style compressed",
-    "build:scss": "npm run compile:scss && npm run minify:scss && npm run map:scss",
-    "build:deploy": "npm run build && firebase deploy"
+    "build:scss": "node init && npm run compile:scss && npm run minify:scss && npm run map:scss",
+    "build:deploy": "node init && npm run build && firebase deploy"
   },
   "browserslist": [
     ">0.2%",
@@ -29,6 +29,7 @@
     "classnames": "2.3.1",
     "cors": "^2.8.5",
     "firebase": "^9.17.1",
+    "leaflet": "^1.9.4",
     "moment": "2.29.4",
     "nouislider": "15.2.0",
     "react": ">=16.0.0",
@@ -40,6 +41,7 @@
     "react-dom": ">=16.0.0",
     "react-dropzone": "^14.2.3",
     "react-image-crop": "^10.0.9",
+    "react-leaflet": "^4.2.1",
     "react-router-dom": "5.2.0",
     "react-scripts": "5.0.1",
     "reactstrap": "8.9.0",
